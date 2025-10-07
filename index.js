@@ -34,7 +34,7 @@ const client = new Discord.Client({
     afk: false,
     status : "dnd",
     activity: {
-      name: `${config.prefix}help || Tech Boy Gaming`,
+      name: `${config.prefix}help || Nhót`,
       type: 'LISTENING',
     },
   }
